@@ -6,8 +6,15 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="arrayData" />
+        <module name="functions" />
         <module name="cars_project" />
+        <module name="RollDices" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Function" target="21" />
+      <module name="rollDices" target="21" />
+    </bytecodeTargetLevel>
   </component>
 </project>
